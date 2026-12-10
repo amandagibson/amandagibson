@@ -20,7 +20,7 @@
 
 ### ▶ Skills unlocked
 
-`JavaScript` `React` `HTML` `CSS` `Ruby on Rails` `Node.js` `Docusaurus`
+`JavaScript` `React` `HTML` `CSS` `Ruby on Rails` `Node.js`
 
 <p align="center">
   <img src="assets/footer.svg" width="100%" alt="Thanks for stopping by">
