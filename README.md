@@ -1,10 +1,11 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Hi! I'm Amanda, a fullstack software engineer studying FED '28 at Hyper Island in Stockholm.">
+  <img src="assets/header.svg" width="100%" alt="Hi! I'm Amanda, a fullstack engineer with 5 years' experience, back from a break and levelling up at Hyper Island.">
 </p>
 
 ### ▶ About me
 
-- 🛠️ Fullstack software engineer, currently studying frontend development (FED '28) at Hyper Island
+- 🛠️ Fullstack software engineer with 5 years of professional experience
+- 🌱 Back after a couple of years away, sharpening my frontend skills at Hyper Island (FED '28)
 - 📍 Stockholm, Sweden
 - 📓 I write down the things I keep having to look up in [Dev Notes](https://amandagibson.github.io/dev-notes/)
 - 📷 When I'm not coding, I'm shooting film
